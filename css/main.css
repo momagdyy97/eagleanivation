@@ -1,0 +1,77 @@
+/* Eagle Anivation — Stage 1 responsive theme (Bootstrap 4 base) */
+:root{
+  --ea-navy:#0b2545;
+  --ea-blue:#134074;
+  --ea-sky:#8da9c4;
+  --ea-gold:#e0a800;
+  --ea-light:#f7f9fc;
+  --ea-dark:#06172b;
+}
+
+html { scroll-behavior: smooth; }
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;
+  color:#1d2734; background:var(--ea-light);
+}
+
+/* NAVBAR */
+.navbar{ background:linear-gradient(90deg,var(--ea-navy),var(--ea-blue)); }
+.navbar-brand{ font-weight:700;color:#fff!important;letter-spacing:.3px; }
+.nav-link{ color:#eaf1fb!important;opacity:.9; }
+.nav-link:hover,.nav-item.active .nav-link{ opacity:1; }
+
+/* HERO */
+.hero{
+  color:#fff;
+  background: radial-gradient(1200px 600px at 10% 20%, #17365e 0%, var(--ea-navy) 60%, var(--ea-dark) 100%);
+  padding:72px 0;
+}
+.hero .display-4,.hero .display-5{
+  font-weight:600;
+  line-height:1.2;
+}
+.hero p.lead{ opacity:.95; }
+
+/* CARDS / SECTIONS */
+.section{ padding:60px 0; }
+.card{
+  border:0;border-radius:.75rem;
+  box-shadow:0 8px 24px rgba(6,23,43,.08);
+}
+.card-title{ color:var(--ea-blue); }
+
+/* LOGO GRID PLACEHOLDERS */
+.logo-box{
+  background:#e5e5e5;border-radius:.5rem;height:90px;
+  display:flex;align-items:center;justify-content:center;
+  color:#777;font-weight:600;font-size:1.6rem;
+}
+
+/* FOOTER */
+.footer{ background:#0a1a30;color:#a8b7cc;padding:28px 0;font-size:.95rem; }
+.footer a{ color:#e1e9f5; }
+
+/* CONTACT FORM */
+#contact-status{ display:none;margin-top:10px; }
+#contact-status.show{ display:block; }
+
+/* RESPONSIVE TWEAKS */
+@media (max-width: 575.98px){
+  .hero{ padding:56px 0; }
+  .hero .display-4{ font-size:2rem; }
+  .card{ margin-bottom:1rem; }
+}
+
+@media (min-width: 576px) and (max-width: 991.98px){
+  .hero .display-4{ font-size:2.5rem; }
+}
+
+@media (min-width: 992px){
+  .hero{ padding:96px 0; }
+  .hero .display-4{ font-size:3.2rem; }
+}
+
+@media (min-width: 1400px){
+  .container{ max-width: 1200px; } /* nicer on big screens */
+  .hero .display-4{ font-size:3.6rem; }
+}
